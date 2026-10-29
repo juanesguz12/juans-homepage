@@ -4,8 +4,7 @@ let damage = 1;
 let roomNumber = 1;
 let gameOver = false;
 
-// Each room has a position on the floor map.
-// Rooms next to each other are connected.
+
 
 const rooms = {
   start:    { x: 3, y: 2, type: "start" },
