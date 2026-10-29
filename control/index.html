@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+  <title>Isaac's Choices</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+  <div id="game">
+
+    <div id="minimap">
+    <img src="floor-map.png" alt="Floor Map">
+    <div id="player-marker"></div>
+</div>
+
+    <div id="stats">
+      <span id="health">♥ 6</span>
+      <span id="damage">DAMAGE 1</span>
+      <span id="room">ROOM 1</span>
+    </div>
+
+    <div id="room-area">
+
+      <button class="door top" id="top"
+              onclick="enterDoor('top')">
+        <img src="normal-door.png" alt="Top door">
+      </button>
+
+      <button class="door bottom" id="bottom"
+              onclick="enterDoor('bottom')">
+        <img src="normal-door.png" alt="Bottom door">
+      </button>
+
+      <button class="door left" id="left"
+              onclick="enterDoor('left')">
+        <img src="normal-door.png" alt="Left door">
+      </button>
+
+      <button class="door right" id="right"
+              onclick="enterDoor('right')">
+        <img src="normal-door.png" alt="Right door">
+      </button>
+
+      <div id="center">
+        <img id="isaac" src="Isaac.webp" alt="Isaac">
+        <p id="message">choose a door</p>
+      </div>
+
+    </div>
+
+
+
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

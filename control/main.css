@@ -1,0 +1,204 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: black;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+#game {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#stats {
+  display: flex;
+  justify-content: center;
+  gap: 45px;
+  padding: 25px;
+  font-size: 15px;
+}
+
+#health {
+  color: #e64a4a;
+}
+
+#room-area {
+  position: relative;
+  width: 100%;
+  max-width: 1000px;
+  height: 75vh;
+  min-height: 450px;
+  background: black;
+}
+
+#center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+#isaac {
+  width: 130px;
+  height: 130px;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
+#message {
+  margin-top: 25px;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+/* DOORS */
+
+.door {
+    position: absolute;
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.door img {
+    display: block;
+    width: 150px;
+    height: auto;
+    image-rendering: pixelated;
+}
+
+.door:hover {
+    filter: brightness(1.5);
+}
+
+/* TOP DOOR */
+.top {
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* BOTTOM DOOR */
+.bottom {
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%) rotate(180deg);
+}
+
+/* LEFT DOOR */
+.left {
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%) rotate(-90deg);
+}
+
+/* RIGHT DOOR */
+.right {
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%) rotate(90deg);
+}
+
+.door.hidden {
+    display: none;
+}
+
+#restart {
+  margin: 20px;
+  background: none;
+  color: #999;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+#restart:hover {
+  color: white;
+}
+
+@media (max-width: 600px) {
+  #stats {
+    gap: 15px;
+    font-size: 12px;
+  }
+
+  .door img {
+    width: 80px;
+  }
+
+  #isaac {
+    width: 100px;
+    height: 100px;
+  }
+
+  #message {
+    font-size: 14px;
+  }
+}
+
+/* Treasure item and boss images */
+
+#isaac {
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+/* Make boss larger than Isaac */
+
+#isaac.boss {
+    width: 250px;
+    height: 250px;
+}
+
+/* Item image */
+
+#isaac.item {
+    width: 160px;
+    height: 160px;
+}
+
+/* MINIMAP */
+
+#minimap {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    width: 200px;
+    z-index: 100;
+}
+
+#minimap img {
+    display: block;
+    width: 100%;
+    height: auto;
+    image-rendering: pixelated;
+}
+
+/* Player location marker */
+
+#player-marker {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background: red;
+    border: 2px solid white;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
