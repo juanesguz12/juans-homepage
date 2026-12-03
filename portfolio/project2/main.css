@@ -6,3 +6,550 @@ img{
     max-width:100%;
 }
 
+/* ==========================
+   GLOBAL
+========================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f7f7f5;
+  color: #111111;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+figure {
+  margin: 0;
+}
+
+figcaption {
+  font-size: 11px;
+  color: #666;
+  margin-top: 12px;
+}
+
+
+/* ==========================
+   NAVIGATION
+========================== */
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 4.3%;
+  border-bottom: 1px solid #111;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo span {
+  font-size: 10px;
+  vertical-align: top;
+}
+
+nav {
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  font-size: 12px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+
+/* ==========================
+   PROJECT INTRODUCTION
+========================== */
+
+.project-hero {
+  padding: 80px 4.3% 40px;
+}
+
+.hero-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  letter-spacing: 1px;
+  margin-bottom: 40px;
+}
+
+.project-hero h1 {
+  font-size: clamp(35px, 6vw, 100px);
+  font-weight: bold;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.project-hero h1 span {
+  color: inherit;
+}
+
+.hero-description {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.hero-description p {
+  max-width: 650px;
+  font-size: 16px;
+}
+
+.hero-description span {
+  font-size: 11px;
+}
+
+
+/* ==========================
+   MAIN PROJECT IMAGE
+========================== */
+
+.hero-image-section {
+  padding: 0 4.3% 60px;
+}
+
+.hero-image {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.hero-image img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+
+/* ==========================
+   SECTION HEADINGS
+========================== */
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  border-top: 1px solid #111;
+  padding-top: 18px;
+  margin-bottom: 40px;
+}
+
+.section-heading h2 {
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.section-heading span {
+  font-size: 11px;
+  letter-spacing: 0.5px;
+}
+
+
+/* ==========================
+   PROJECT DETAILS
+========================== */
+
+.project-details {
+  padding: 20px 4.3% 80px;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 10%;
+  align-items: start;
+}
+
+.details-list {
+  width: 100%;
+}
+
+.detail {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 20px;
+  padding: 15px 0;
+  border-bottom: 1px solid #ccc;
+}
+
+.detail span {
+  font-size: 11px;
+  letter-spacing: 0.5px;
+  color: #666;
+}
+
+.detail p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+
+/* ==========================
+   PROJECT OVERVIEW
+========================== */
+
+.project-summary {
+  max-width: 750px;
+}
+
+.small-label {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+  margin-bottom: 20px;
+}
+
+.project-summary h2 {
+  font-size: clamp(28px, 3vw, 50px);
+  font-weight: bold;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin-bottom: 25px;
+}
+
+.project-summary h2 em {
+  font-style: normal;
+  color: inherit;
+}
+
+.project-summary p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+
+/* ==========================
+   TOUR PROMOTION GALLERY
+========================== */
+
+.tour-gallery-section {
+  padding: 20px 4.3% 80px;
+}
+
+.tour-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px 25px;
+  align-items: start;
+}
+
+.tour-image {
+  width: 100%;
+}
+
+.tour-image img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* First image */
+
+.image-one {
+  grid-column: 1;
+}
+
+/* Second image */
+
+.image-two {
+  grid-column: 2;
+}
+
+/* Third image spans both columns */
+
+.image-three {
+  grid-column: 1 / -1;
+}
+
+.image-three img {
+  width: 100%;
+  margin: 0 auto;
+}
+
+
+/* ==========================
+   TYPOGRAPHIC DIVIDER
+========================== */
+
+/* Hidden to remove the previous
+   decorative red section */
+
+.tour-statement {
+  display: none;
+}
+
+
+/* ==========================
+   PROJECT CONCEPT
+========================== */
+
+.text-section {
+  padding: 20px 4.3% 80px;
+}
+
+.text-layout {
+  width: 100%;
+}
+
+.section-number {
+  display: none;
+}
+
+.text-content {
+  max-width: 850px;
+}
+
+.text-content h2 {
+  font-size: clamp(28px, 3vw, 50px);
+  font-weight: bold;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin-bottom: 30px;
+}
+
+.text-content p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+
+/* ==========================
+   FULL WIDTH IMAGES
+========================== */
+
+.image-section {
+  padding: 0 4.3% 60px;
+}
+
+.image-section figure {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.image-section img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+
+/* ==========================
+   NEXT PROJECT
+========================== */
+
+.next-project {
+  margin: 0 4.3%;
+  padding: 30px 0 60px;
+  border-top: 1px solid #111;
+}
+
+.next-project > span {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+  margin-bottom: 20px;
+}
+
+.next-project a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.next-project a:hover {
+  text-decoration: underline;
+}
+
+
+/* ==========================
+   BACK BUTTON
+========================== */
+
+.back-button {
+  display: inline-block;
+  margin: 30px 4.3% 0;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+.back-button:hover {
+  text-decoration: underline;
+}
+
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 30px 4.3%;
+  border-top: 1px solid #111;
+  font-size: 11px;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width: 1000px) {
+
+  .details-grid {
+    gap: 5%;
+  }
+
+  .tour-gallery {
+    gap: 30px 20px;
+  }
+
+}
+
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 768px) {
+
+  .site-header {
+    padding: 20px 5%;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+
+  nav {
+    gap: 15px;
+  }
+
+  nav a {
+    font-size: 10px;
+  }
+
+  .project-hero {
+    padding: 40px 5% 30px;
+  }
+
+  .hero-labels {
+    margin-bottom: 30px;
+  }
+
+  .project-hero h1 {
+    font-size: 9vw;
+  }
+
+  .hero-description {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .hero-image-section,
+  .image-section {
+    padding: 0 5% 40px;
+  }
+
+  .project-details,
+  .tour-gallery-section,
+  .text-section {
+    padding: 20px 5% 50px;
+  }
+
+  .details-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .section-heading {
+    margin-bottom: 25px;
+  }
+
+  .section-heading h2 {
+    font-size: 14px;
+  }
+
+  .detail {
+    grid-template-columns: 90px 1fr;
+  }
+
+  .tour-gallery {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .image-one,
+  .image-two,
+  .image-three {
+    grid-column: 1;
+  }
+
+  .next-project {
+    margin: 0 5%;
+  }
+
+  .next-project a {
+    font-size: 20px;
+  }
+
+  footer {
+    flex-wrap: wrap;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+}
+
