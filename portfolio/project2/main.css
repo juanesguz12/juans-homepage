@@ -573,8 +573,8 @@ footer a:hover {
 
 .handwritten-heading {
   display: block;
-  width: 100%;
-  max-width: 2000px;
+  width: 50%;
+  max-width: 600px;
   height: auto;
   margin: 0;
   position: static;
