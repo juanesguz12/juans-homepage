@@ -553,3 +553,74 @@ footer a:hover {
 
 }
 
+
+/* ==========================
+   HANDWRITTEN TYPOGRAPHY
+========================== */
+
+/* Main project title */
+
+.handwritten-title {
+  display: block;
+  width: 80%;
+  max-width: 1100px;
+  height: auto;
+  margin: 0 auto;
+  position: static;
+}
+
+
+/* Large section headings */
+
+.handwritten-heading {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  margin: 0;
+  position: static;
+}
+
+
+/* Project overview heading */
+
+.project-summary .handwritten-heading {
+  max-width: 450px;
+}
+
+
+/* Artist headings */
+
+.tour-statement .handwritten-heading {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+
+/* Preserve original image appearance */
+
+.handwritten-title,
+.handwritten-heading {
+  filter: none;
+  opacity: 1;
+  object-fit: contain;
+}
+
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 768px) {
+
+  .handwritten-title {
+    width: 100%;
+  }
+
+  .handwritten-heading,
+  .project-summary .handwritten-heading,
+  .tour-statement .handwritten-heading {
+    max-width: 350px;
+  }
+
+}

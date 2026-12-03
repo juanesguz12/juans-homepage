@@ -281,11 +281,6 @@ figure {
   gap: 30px;
 }
 
-.process-step {
-  border-top: 1px solid #111;
-  padding-top: 20px;
-}
-
 .process-step span {
   font-size: 11px;
   letter-spacing: 0.5px;
