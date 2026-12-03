@@ -21,7 +21,6 @@ html {
 }
 
 body {
-  background: #f7f7f5;
   color: #111111;
   font-family: Arial, Helvetica, sans-serif;
 }
@@ -562,8 +561,8 @@ footer a:hover {
 
 .handwritten-title {
   display: block;
-  width: 80%;
-  max-width: 1100px;
+  width: 100%;
+  max-width: 4000px;
   height: auto;
   margin: 0 auto;
   position: static;
@@ -575,7 +574,7 @@ footer a:hover {
 .handwritten-heading {
   display: block;
   width: 100%;
-  max-width: 500px;
+  max-width: 2000px;
   height: auto;
   margin: 0;
   position: static;
@@ -585,14 +584,14 @@ footer a:hover {
 /* Project overview heading */
 
 .project-summary .handwritten-heading {
-  max-width: 450px;
+  max-width: 2000px;
 }
 
 
 /* Artist headings */
 
 .tour-statement .handwritten-heading {
-  max-width: 600px;
+  max-width: 2000px;
   margin: 0 auto;
 }
 
